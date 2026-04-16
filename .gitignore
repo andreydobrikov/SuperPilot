@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Worktrees (if using git worktrees skill)
+.worktrees/
+
+# Brainstorming server sessions
+.superpowers/
